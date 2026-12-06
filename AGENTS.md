@@ -100,3 +100,11 @@ Estado persistente (pasta de dados do app no SO, **fora do repo**): `local.json`
    SmartThings com escopos `r:devices:*` + `x:devices:*`.
 5. Commits pequenos, em pt-BR, no formato do histórico
    (ex.: `Painel de apps gerenciável: ...`).
+
+<!-- paneb-editorial:begin -->
+## Editorial, brand and publications
+
+The public narrative of this project is owned by [`paneb-editorial`](https://github.com/thepaneb/paneb-editorial). See [`EDITORIAL.md`](EDITORIAL.md) for the approved positioning, canonical links and the stop rule.
+
+Do not create or edit landing pages, social posts, press kits, OG images or publication automation here. Technical docs and code remain owned by this project.
+<!-- paneb-editorial:end -->
